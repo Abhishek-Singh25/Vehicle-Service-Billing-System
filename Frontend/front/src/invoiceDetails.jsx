@@ -9,7 +9,7 @@ function InvoiceDetails(){
 
     const fetchInvoice=async()=>{
         try{
-            const response=await axios.get(`http://localhost:5000/api/invoices/${id}`);
+            const response=await axios.get(`https://vehicle-service-billing-system.onrender.com/api/invoices/${id}`);
             setInvoice(response.data);
         }
         catch(error){
