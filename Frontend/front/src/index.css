@@ -195,3 +195,40 @@ select{
   padding: 9px 12px;
   font-size: 15px;
 }
+
+@media (max-width:480px){
+  .home-img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  .home-table-style{
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+@media (max-width:600px){
+  .home-img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  .home-table-style{
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+@media (max-width:768px){
+  .home-img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  .home-table-style{
+    width: 100%;
+    overflow-x: auto;
+  }
+}
