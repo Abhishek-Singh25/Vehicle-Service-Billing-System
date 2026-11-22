@@ -30,7 +30,7 @@ function App(){
           quantity: Number(part.quantity)
         })), labourCharges: Number(labourCharges)
       };
-      const response=await axios.post("http://localhost:5000/api/invoices",invoiceData);
+      const response=await axios.post("https://vehicle-service-billing-system.onrender.com/api/invoices",invoiceData);
       setCustomerName("");
       setPhone("");
       setVehicleType("Bike");
