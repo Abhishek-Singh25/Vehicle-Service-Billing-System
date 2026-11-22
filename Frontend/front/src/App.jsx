@@ -50,7 +50,7 @@ function App(){
 
   const fetchInvoices=async()=>{
     try{
-      const response=await axios.get("http://localhost:5000/api/invoices");
+      const response=await axios.get("https://vehicle-service-billing-system.onrender.com/api/invoices");
       setInvoices(response.data);
     }
     catch(error){
@@ -64,7 +64,7 @@ function App(){
         if(!confirmDelete){
           return;
         }
-        await axios.delete(`http://localhost:5000/api/invoices/${id}`);
+        await axios.delete(`https://vehicle-service-billing-system.onrender.com/api/invoices/${id}`);
         alert("Invoice deleted successfully");
         fetchInvoices();
       }
