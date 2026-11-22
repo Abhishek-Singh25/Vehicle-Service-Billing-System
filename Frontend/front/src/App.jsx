@@ -81,7 +81,7 @@ function App(){
     <Routes>
       <Route path="/" element={
         <div>
-      <img src="heading.png" alt="Vehicle Service and Repair Billing" />
+      <img src="heading.png" alt="Vehicle Service and Repair Billing" className="home-img" />
       <h2 style={{marginTop:"10px"}}>Customer Details</h2>
 
       <input type="text"
@@ -150,11 +150,12 @@ function App(){
 
       <h2 style={{marginTop:"40px"}}>Invoice History</h2>
 
-      <input type="text" placeholder="Search by Invoice Number" value={searchTerm}
+      <input type="text" placeholder="Search by Invoice Number and Name" value={searchTerm}
         onChange={(e)=>setSearchTerm(e.target.value)}
         className="search"
       />
 
+<div className="home-table-style">
 <table border="1" cellPadding="10" style={{margin:"auto", borderCollapse:"collapse", marginBottom:"45px"}}>
     <thead>
         <tr>
@@ -196,6 +197,7 @@ function App(){
           ).length===0 && (<tr><td colSpan="7">No Invoice Found</td></tr>)}
     </tbody>
 </table>
+</div>
     </div>
       }/>
       <Route path="/invoice/:id" element={<InvoiceDetails/>}/>
