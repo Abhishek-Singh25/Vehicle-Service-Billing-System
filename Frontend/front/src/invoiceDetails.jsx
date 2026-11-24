@@ -58,6 +58,8 @@ function InvoiceDetails(){
                     <p>Service: {invoice.service}</p>
 
                     <h2 style={{marginTop:"20px"}}>Spare Parts</h2>
+
+                    <div className="home-table-style">
                     <table border="1" cellPadding="10" style={{margin:"auto", borderCollapse: "collapse"}}>
                         <thead>
                             <tr>
@@ -75,6 +77,7 @@ function InvoiceDetails(){
                                 ))}
                         </tbody>
                     </table>
+                    </div>
 
                     <h2 style={{marginTop:"20px"}}>Payment Details</h2>
                     <p>Labour Charges: ₹ {invoice.labourCharges}</p>
