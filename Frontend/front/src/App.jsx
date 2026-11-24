@@ -150,7 +150,7 @@ function App(){
 
       <h2 style={{marginTop:"40px"}}>Invoice History</h2>
 
-      <input type="text" placeholder="Search by Invoice Number and Name" value={searchTerm}
+      <input type="text" placeholder="Search by Invoice Number or Name" value={searchTerm}
         onChange={(e)=>setSearchTerm(e.target.value)}
         className="search"
       />
