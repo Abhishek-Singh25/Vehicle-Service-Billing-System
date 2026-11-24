@@ -207,6 +207,9 @@ select{
     width: 100%;
     overflow-x: auto;
   }
+  .invoice-header img{
+    margin-bottom: -5px;
+  }
 }
 @media (max-width:600px){
   .home-img{
@@ -219,6 +222,9 @@ select{
     width: 100%;
     overflow-x: auto;
   }
+  .invoice-header img{
+    margin-bottom: -5px;
+  }
 }
 @media (max-width:768px){
   .home-img{
@@ -230,5 +236,8 @@ select{
   .home-table-style{
     width: 100%;
     overflow-x: auto;
+  }
+  .invoice-header img{
+    margin-bottom: -5px;
   }
 }
